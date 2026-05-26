@@ -1,0 +1,1 @@
+vllm serve  our-model-files  --served-model-name our-model  --host=0.0.0.0 --port 6544 --tensor-parallel-size=4 --max-model-len 32768 --api-key token-abc123 --trust-remote-code
